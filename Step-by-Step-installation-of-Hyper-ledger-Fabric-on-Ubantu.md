@@ -1,4 +1,4 @@
-## Prerequisites
+## Prerequisites and other software required 
 
 **A)Install cURL**
 
