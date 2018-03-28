@@ -116,6 +116,8 @@ D).install latest version of nodejs
 
    node -v and npm -v (for version check)
 
+Reference: https://nodejs.org/en/download/package-manager/
+
 E)install Python
 
   sudo apt-get install python
