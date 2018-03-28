@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1.Install cURL
+**A)Install cURL**
 
 --> Download from the link    (https://curl.haxx.se/download.html) or
 
@@ -12,25 +12,70 @@
 
 $ curl -I https://www.google.co.in/
 
-output: it will show header as follows:
+output: it will show header with some information:
 
-hitesh@hitesh-VirtualBox:~$ curl -I https://www.google.co.in/
-HTTP/1.1 200 OK
-Date: Mon, 05 Mar 2018 09:32:16 GMT
-Expires: -1
-Cache-Control: private, max-age=0
-Content-Type: text/html; charset=ISO-8859-1
-P3P: CP="This is not a P3P policy! See g.co/p3phelp for more info."
-Server: gws
-X-XSS-Protection: 1; mode=block
-X-Frame-Options: SAMEORIGIN
-Set-Cookie: 1P_JAR=2018-03-05-09; expires=Wed, 04-Apr-2018 09:32:16 GMT; path=/; domain=.google.co.in
-Set-Cookie: NID=125=Wxq16SvU02cUn9HaNFUwNWqlhKWx1VDmZ8OCRIrU6DwWD-Ow1QRIZRpyZ0qToGo3KVu8gedevzB1_0kP2xf0_y3jpCP_Hn2zf8KNU7KYmZi5xT5jhCSDC54g10AFT9rw; expires=Tue, 04-Sep-2018 09:32:16 GMT; path=/; domain=.google.co.in; HttpOnly
-Alt-Svc: hq=":443"; ma=2592000; quic=51303431; quic=51303339; quic=51303338; quic=51303337; quic=51303335,quic=":443"; ma=2592000; v="41,39,38,37,35"
-Transfer-Encoding: chunked
-Accept-Ranges: none
-Vary: Accept-Encoding
 
-2.Docker and Docker Compose
 
--->
+**B)Docker and Docker Compose**
+
+    1. Uninstall old versions: Older versions of Docker were called docker or docker-engine. If these are installed, uninstall them:
+
+         sudo apt-get remove docker docker-engine docker.io
+
+   2.Get Docker CE(Community edition) for Ubuntu: we will Install using the repository(some other ways are also there).Before you install Docker CE for the first time on a new host machine, you need to set up the Docker repository. Afterward, you can install and update Docker from the repository.
+
+    a**.Set up the repository**
+
+      1. Update the apt package index:
+
+         sudo apt-get update
+
+      2. Install packages to allow apt to use a repository over HTTPS:
+
+          sudo apt-get install \
+               apt-transport-https \
+               ca-certificates \
+               curl \
+               software-properties-common
+
+       3.Add Docker’s official GPG key:
+         
+          curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+       4.Verify that you now have the key with the fingerprint 9DC8 5822 9FC7 DD38 854A E2D8 8D81 803C 0EBF CD88, by searching for the last 8 characters of the fingerprint.
+
+            sudo apt-key fingerprint 0EBFCD88
+ 
+        5.Use the following command to set up the stable repository. You always need the stable repository, even if you want to install builds from the edge or test repositories as well. To add the edge or test repository, add the word edge or test (or both) after the word stable in the commands below.
+
+             sudo add-apt-repository \
+                  "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+                  $(lsb_release -cs) \
+                  stable edge" 
+    
+
+
+       ** b.Install Docker CE**
+
+        1. Update the apt package index:
+
+           sudo apt-get update
+        
+        2.Install the latest version of Docker CE, or go to the next step to install a specific version. Any existing installation of Docker is replaced.
+
+            sudo apt-get install docker-ce
+
+    **NOTE:**  On production systems, you should install a specific version of Docker CE instead of always using the latest. This output is truncated. List the available versions.
+
+            sudo apt-get install docker-ce=<VERSION>
+     
+
+  
+        3.Verify that Docker CE is installed correctly by running the hello-world image:
+
+          sudo docker run hello-world
+
+
+**REFERENCE:**  https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
+
