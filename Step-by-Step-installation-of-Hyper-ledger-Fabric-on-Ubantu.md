@@ -83,3 +83,45 @@ output: it will show header with some information:
   sudo apt install docker-compose
 
 
+**C)Install go lang:**
+
+   1. wget https://dl.google.com/go/go1.9.4.linux-amd64.tar.gz
+   
+   2.sudo tar -xvf go1.9.4.linux-amd64.tar.gz
+      
+   3.move to folder   
+
+     sudo mv go /usr/local
+
+    
+
+   **Setup Go Environment:**
+        1.First, you will need to check that you have set your $GOPATH environment variable.
+
+           echo $GOPATH   (if nothing display after this cmd than we need to set our GOPATH)
+
+         2.Set the $GOPATH environment variable.
+            
+           export GOPATH=$HOME/go
+
+           export PATH=$GOPATH/bin:/usr/local/go/bin:$PATH
+
+REFERENCE: https://tecadmin.net/install-go-on-ubuntu/
+
+D).install latest version of nodejs
+  
+   curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+
+   sudo apt-get install -y nodejs
+
+   node -v and npm -v (for version check)
+
+E)install Python
+
+  sudo apt-get install python
+  
+  python --version        
+            
+
+
+
