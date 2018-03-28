@@ -78,4 +78,8 @@ output: it will show header with some information:
 
 **REFERENCE:**  https://docs.docker.com/install/linux/docker-ce/ubuntu/
 
+C)install docker-compose:
+
+  sudo apt install docker-compose
+
 
