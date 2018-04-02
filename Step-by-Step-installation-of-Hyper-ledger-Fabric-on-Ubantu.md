@@ -1,4 +1,15 @@
-## Prerequisites and other software required 
+### Prerequisites
+
+NOTE 1): Run below command to install the Prerequisites
+
+     curl -O https://hyperledger.github.io/composer/prereqs-ubuntu.sh
+
+     chmod u+x prereqs-ubuntu.sh
+
+      ./prereqs-ubuntu.sh
+
+       2)use manual below steps in case script not work
+
 
 **A)Install cURL**
 
@@ -122,7 +133,22 @@ E)install Python
 
   sudo apt-get install python
   
-  python --version     
+  python --version 
+
+
+  ###   Install platform specific Binaries and Docker Images
+   
+    1.we will install the Hyperledger Fabric platform-specific binaries.Please execute the following command from within the directory into which you will extract the platform-specific binaries:
+
+        curl -sSL https://goo.gl/6wtTN5 | bash -s 1.1.0 
+
+    2.  clone the fabric-sample(Don't use sudo for this)
+      
+        git clone -b master https://github.com/hyperledger/fabric-samples.git
+
+        
+
+
 
    
             
