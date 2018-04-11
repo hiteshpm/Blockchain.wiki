@@ -93,6 +93,15 @@ output: it will show header with some information:
 
   sudo apt install docker-compose
 
+NOTE:run "docker ps " command 
+        if you will get permission denied error than do following things: first check some things by using following 
+        command
+
+
+      cmd1:  systemctl unmask docker.service
+      cmd2:  systemctl unmask docker.socket
+      cmd3:  systemctl start docker docker.service
+ 
 
 **C)Install go lang:**
 
