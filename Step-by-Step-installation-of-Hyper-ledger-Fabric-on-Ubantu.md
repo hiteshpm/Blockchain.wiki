@@ -149,7 +149,7 @@ E)install Python
    
     1.we will install the Hyperledger Fabric platform-specific binaries.Please execute the following command from within the directory into which you will extract the platform-specific binaries:
 
-        curl -sSL https://goo.gl/6wtTN5 | bash -s 1.1.0 
+        curl -sSL https://goo.gl/6wtTN5 | bash -s 1.1.0  (now this one clone the sample and also install all binaries) 
 
     2.  clone the fabric-sample(Don't use sudo for this)
       
