@@ -105,9 +105,10 @@ NOTE:run "docker ps " command
 
 **C)Install go lang:**
 
-   1. wget https://dl.google.com/go/go1.9.4.linux-amd64.tar.gz
+   1.cd /tmp
+     wget https://dl.google.com/go/go1.11.linux-amd64.tar.gz
    
-   2.sudo tar -xvf go1.9.4.linux-amd64.tar.gz
+   2.sudo tar -xvf go1.11.linux-amd64.tar.gz
       
    3.move to folder   
 
@@ -120,7 +121,27 @@ NOTE:run "docker ps " command
 
            echo $GOPATH   (if nothing display after this cmd than we need to set our GOPATH)
 
-         2.Set the $GOPATH environment variable.
+        2.setup in shell profile(recommended)
+           GOROOT is the location where Go package is installed on your system.
+           GOPATH is the location of your work directory. For example here directory is 
+
+          Open your `.profile`file and add global variable as follow at the end of the file. You may want to add this into .zshrc or.bashrc file as per your shell configuration.
+
+        go to sudo vim ~/.bashrc  and append following variables and save file.
+
+
+          export GOROOT=/usr/local/go
+          export GOPATH=$HOME/go
+          export PATH=$GOPATH/bin:$GOROOT/bin:$PATH
+
+
+        3. Update current shell session
+           source ~/.profile
+
+         This will allow you to use go commands without restarting your terminal.
+        
+        
+        3.Set the $GOPATH environment variable.(temporary)
             
            export GOPATH=$HOME/go
 
